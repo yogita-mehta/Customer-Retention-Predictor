@@ -151,10 +151,3 @@ FastAPI auto-generates interactive documentation:
 | Serialisation     | joblib                      |
 
 ---
-
-## Resume Talking Points
-
-- Designed and deployed a **real-time ML inference API** using FastAPI with sub-10 ms p99 latency  
-- Implemented a **Gradient Boosting Classifier** pipeline with StandardScaler preprocessing, achieving > 0.85 ROC-AUC  
-- Applied **MLOps best practices**: model versioning, artifact management via joblib, lifespan-based resource management  
-- Defined **Pydantic v2 schemas** for strict input validation and self-documenting OpenAPI specs  
